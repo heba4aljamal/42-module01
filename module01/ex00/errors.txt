@@ -1,0 +1,37 @@
+MISTAKE 1
+- What the AI says:
+The AI says that the Young Traveller Grant is available to all private-sector employees under 35.
+
+- What the portal says (section §2):
+The official portal states: "Young people under 30 in an apprenticeship or vocational training."
+
+It also requires applicants to be enrolled in a training centre or have an ongoing apprenticeship contract, and to rent a home near the place of training or the host company.
+
+- How I found out:
+I compared the AI's answer with section §2 of the Official Benefits Portal. I found that the AI gave an incorrect age limit and incorrectly stated that all private-sector employees under 35 could receive the grant.
+
+
+
+MISTAKE 2
+
+- What the AI says:
+The AI says that families with two dependent children can claim the Large Family Bonus.
+
+- What the portal says (section §3):
+The official portal states that families must have at least 3 dependent children, and the youngest child must have been born less than 2 years ago (or be expected). The move must take place between the 4th month of pregnancy and the youngest child's 2nd birthday. The application must be made within 6 months of the move and is subject to income conditions.
+
+- How I found out:
+I compared the AI's answer with section §3 of the Official Benefits Portal. I found that the AI incorrectly stated that two dependent children are enough, while the official portal requires at least three dependent children.
+
+
+
+MISTAKE 3
+
+- What the AI says:
+The AI says that there is a Family Mobility Tax Credit that refunds 25% of moving costs, up to €2,000, and that applicants should use box 7MF.
+
+- What the portal says:
+I checked sections §1 to §7 of the Official Benefits Portal and found no benefit called Family Mobility Tax Credit. The portal also states: "No other moving benefit is currently offered by the organisations of the Galactic Union."
+
+- How I found out:
+I compared the AI's answer with all the sections of the Official Benefits Portal. I found that the AI invented a tax credit, including its name, refund percentage, maximum amount, and application box. None of these details appears on the official portal.

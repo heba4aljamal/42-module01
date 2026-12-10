@@ -1,0 +1,12 @@
+| Action | Owner | Deadline |
+|---|---|---|
+| Confirm the final launch quantity with Helena: 1,500 units for launch, with the possibility of 300 additional units delivered after launch. | Me | Within the next few days, and no later than 6 days |
+| Confirm the exact quantity of glass globes and book the transport slot. | You (quantity confirmation) / Aiko (transport booking) | Within 6 days |
+| Prepare the matt brass 3D renders of the 3 lamps. | Sofia | Within 3 days |
+| Produce the 3 matt brass prototypes. | Thomas | In 9 days |
+| Deliver the 1,500 glass globes to the Light City site. | Kofi (Santraginus Glass) | In 3 weeks |
+| After globe delivery: 2 weeks for assembly + 3 days for transport; before launch in 42 days. | Thomas (assembly) / Aiko (transport) | Before the launch in 42 days |
+| Confirm the packaging artwork deadline and whether Helena must approve the new design before printing. | Me | As soon as possible |
+| Update the AUBE packaging files with Bazar Betelgeuse's new logo and obtain approval before printing. | Sofia (design) / Helena (approval) | Before printing; new logo In 10 days |
+| Prepare a short AUBE project status update covering progress, risks and recommendations for the management committee. | Me | In 3 days, before 9:00 AM |
+| Arrange a call with Helena to reassure her and confirm the final quantities. | Me | Within the next few days |
